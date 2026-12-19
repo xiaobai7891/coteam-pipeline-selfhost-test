@@ -4,7 +4,7 @@ version: 1
 preset: startup
 
 # record: write code, open pull requests, review them, never merge.
-mode: record
+mode: off
 base: main
 language: zh
 
