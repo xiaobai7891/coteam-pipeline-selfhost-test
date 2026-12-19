@@ -78,8 +78,9 @@ about the code in a comment or drafts a feature request into a spec issue (a spe
 has approved is then held to that version); work handed over only by the label of an owner
 or someone listed, and held to the issue as it was then; a review, as their commit status, of
 pull requests people open; the writer and the reviewer kept apart by the models they are set
-to run rather than by their CLIs; and risk rules for the files a change adds. So far it is
-tested in the test suite; the demonstration repository has not run this release yet.
+to run rather than by their CLIs; and risk rules for the files a change adds. It has now run
+end to end on a private demonstration repository in `record` mode with `authorize.work.strict`;
+Claude Code and the new keys other than `authorize.work` remain tested only in the test suite.
 
 What has not been verified: a codebase of real size, or any stack but a small Node
 project; a repository owned by an organisation; answers by people who are not owners and
