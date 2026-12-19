@@ -8,7 +8,7 @@ mode: record
 base: main
 language: zh
 
-owners: [Tinghecui]
+owners: [xiaobai7891]
 
 # Only a work label an owner put on hands an issue over, and the run's result is pushed only
 # while that label and the issue's title and body are still what the run started from.
