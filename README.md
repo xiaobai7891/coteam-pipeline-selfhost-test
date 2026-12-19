@@ -1,3 +1,5 @@
+> **CoTeam pipeline self-hosting test mirror. Unofficial.** The source repository is [Tinghecui/coteam-pipeline](https://github.com/Tinghecui/coteam-pipeline): use the engine from there, and report problems there. The issues and pull requests here are tests of the pipeline working on its own code.
+
 # coteam-pipeline
 
 An issue-to-merge development pipeline for small product teams, run by coding agents inside
