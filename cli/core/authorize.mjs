@@ -6,7 +6,8 @@
 // allowed made it, never a bot. An issue with more than one work label is handed over by the
 // newest event of them that counts. Nothing records the body as it was at that moment (GitHub's
 // issue events do not record edits), so what the executor is given is fixed when it starts (the
-// work order) and checked again before anything is pushed.
+// work order) and checked again before anything is pushed: `staleOrder` in cli/roles/fix.mjs,
+// which the publish job runs.
 import { workLabels } from "./config.mjs"
 import { digest } from "./handoff.mjs"
 import { T } from "./text.mjs"
