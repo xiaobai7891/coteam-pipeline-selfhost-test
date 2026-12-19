@@ -2,3 +2,4 @@
 {"at":"2026-12-19T13:15:59.876Z","role":"reviewer","agent":"codex","issue":3,"row":0,"pr":4,"sha":"43c0580604c7bc1310dedc9e328911702088d0ef","run":"50491758079","outcome":"approve","turns":3,"usd":0,"model":"gpt-6-astra"}
 {"at":"2026-12-19T13:21:40Z","role":"executor","agent":"codex","issue":5,"row":null,"pr":6,"run":"50492208489","outcome":"pr","head":"ccf0979fbd8d78493c777a19644ed3a3896b5779","turns":11,"usd":0,"model":"gpt-6-astra","expected":"gpt-6-astra"}
 {"at":"2026-12-19T13:23:34.554Z","role":"reviewer","agent":"codex","issue":5,"row":0,"pr":6,"sha":"ccf0979fbd8d78493c777a19644ed3a3896b5779","run":"50492525430","outcome":"approve","turns":5,"usd":0,"model":"gpt-6-astra"}
+{"at":"2026-12-19T13:27:33Z","role":"executor","agent":"codex","issue":8,"row":null,"pr":null,"run":"50492848150","outcome":"cannot_fix","turns":5,"usd":0,"model":"gpt-6-astra","expected":"gpt-6-astra"}
